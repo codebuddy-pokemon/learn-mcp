@@ -62,10 +62,10 @@ npm run deploy
 
 ## Practice questions
 
-Practice: (to add: my ten answers, written without AI, then my score)
+Practice: 1 B, 2 D, 3 A, 4 C, 5 A, 6 C, 7 B, 8 D, 9 B, 10 C (score: 10/10)
 
 ## Reflection
 
-- What I learned: (to add)
-- What was hard, and how I got past it: (to add)
-- What I will learn next on my own: (to add)
+- What I learned: I learned building MCP, creating cloudflare account and understand its working.
+- What was hard, and how I got past it: With the help of Claude things got easy, any thing which i was unable to understand it helped me, i got some issue during Inspector hanging.
+- What I will learn next on my own: I will do deep dive into MCP.
