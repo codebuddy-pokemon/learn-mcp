@@ -1,0 +1,16 @@
+{
+  // The Worker's name on Cloudflare. It also becomes part of the public URL:
+  // https://learn-mcp-step-01.<your-subdomain>.workers.dev
+  "name": "learn-mcp-step-01",
+
+  // The file Wrangler starts from when it bundles the code.
+  "main": "src/index.ts",
+
+  // Locks the Workers runtime behaviour to this day, so a later Cloudflare
+  // change can't break the server. Set in UTC: a local date ahead of UTC is
+  // rejected. No nodejs_compat flag: it is on by default from 2026-08-04.
+  "compatibility_date": "2026-12-06",
+
+  // Gives the server a free https://*.workers.dev address.
+  "workers_dev": true
+}

@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    // Modern JavaScript, the same the Workers runtime understands.
+    "target": "ES2024",
+    "lib": ["ES2024"],
+    "module": "ES2022",
+
+    // Resolve imports the way a bundler (Wrangler's esbuild) does.
+    "moduleResolution": "bundler",
+
+    // Each file must make sense on its own, because esbuild compiles
+    // files one at a time without TypeScript's whole-program view.
+    "isolatedModules": true,
+
+    // Type-check only. Wrangler does the bundling, so tsc writes no files.
+    "noEmit": true,
+
+    // Strict mode: catch mistakes such as a possibly missing value.
+    "strict": true,
+    "skipLibCheck": true,
+
+    // Types for the Workers runtime (from `wrangler types`), Node, and the
+    // Cloudflare test helpers used in test/.
+    "types": ["./worker-configuration.d.ts", "node", "@cloudflare/vitest-plugin/types"]
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts", "vitest.config.ts"]
+}
