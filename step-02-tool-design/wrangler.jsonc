@@ -1,0 +1,23 @@
+{
+	// The Worker's name on Cloudflare. It also becomes part of the public URL:
+	// https://learn-mcp-step-02.<your-subdomain>.workers.dev
+	"name": "learn-mcp-step-02",
+	// The file Wrangler starts from when it bundles the code.
+	"main": "src/index.ts",
+	// Locks the Workers runtime behaviour to this day, so a later Cloudflare
+	// change can't break the server. Set in UTC: a local date ahead of UTC is
+	// rejected. No nodejs_compat flag: it is on by default from 2026-08-04.
+	"compatibility_date": "2026-12-11",
+	// Gives the server a free https://*.workers.dev address.
+	"workers_dev": true,
+	// The Workers KV namespace that stores the notes. In the code it is
+	// env.NOTES. Create it with:
+	//   npx wrangler kv namespace create learn-mcp-step-02-notes
+	// then paste the id it prints here.
+	"kv_namespaces": [
+		{
+			"binding": "NOTES",
+			"id": "deb5b5dd2d8d4d6f9c80cfd94a0e1024"
+		}
+	]
+}
