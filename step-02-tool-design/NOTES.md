@@ -2,6 +2,10 @@
 
 Live MCP URL: https://learn-mcp-step-02.codebuddy-mcp.workers.dev/mcp
 
+Route: FDE Hackathon
+
+Hours: in class 2 · at home 0 · total 2 (approximate)
+
 Date: 2026-12-11
 
 ## What this server is

@@ -2,6 +2,10 @@
 
 Live MCP URL: https://learn-mcp-step-01.codebuddy-mcp.workers.dev/mcp
 
+Route: FDE Hackathon
+
+Hours: in class 1 · at home 0 · total 1 (approximate)
+
 Date: 2026-12-06
 
 ## What this server is
@@ -60,12 +64,16 @@ npm run deploy
 - **Claude:** Customize → Connectors (or claude.ai/settings/connectors) → Add custom connector → the live URL → Sign-in method "No sign-in". Then switch it on in a new chat. Screenshot: `claude.png`.
 - **ChatGPT:** chatgpt.com/plugins → + → Add custom MCP server → the live URL → "No authentication" → create and install, then call it with `@`. Screenshot: `chatgpt.png`.
 
+## My decisions
+
+- **Cloudflare Workers for hosting.** I chose to deploy my MCP server on Cloudflare Workers because I wanted it to be accessible remotely from both Claude and ChatGPT, without depending on my Mac being online.
+
 ## Practice questions
 
 Practice: 1 B, 2 D, 3 A, 4 C, 5 A, 6 C, 7 B, 8 D, 9 B, 10 C (score: 10/10)
 
 ## Reflection
 
-- What I learned: I learned building MCP, creating cloudflare account and understand its working.
-- What was hard, and how I got past it: With the help of Claude things got easy, any thing which i was unable to understand it helped me, i got some issue during Inspector hanging.
-- What I will learn next on my own: I will do deep dive into MCP.
+- What I learned: I learned how to build an MCP server and create a Cloudflare account, and I understood how it works.
+- What was hard, and how I got past it: With the help of Claude, things got easier: it helped me with anything I was unable to understand. I also had an issue with the Inspector hanging.
+- What I will learn next on my own: I will do a deep dive into MCP. I want to understand how the older initialization handshake worked, and how the client and server establish communication now that the 2026-07-28 spec has removed it.
