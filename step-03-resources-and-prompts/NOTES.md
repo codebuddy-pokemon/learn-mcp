@@ -61,13 +61,14 @@ Tested on 2026-12-25 against the live server.
 | --- | --- | --- | --- |
 | MCP Inspector | Works: `create_note` saved the test note | Works: the note opens at its `note://` address | Works: returns the message with the tag and dates filled in |
 | Claude (desktop app) | Works: a typed request was answered from the notes | Not shown in the **+** menu or on the connector's page | Not shown in the **+** menu or on the connector's page |
-| ChatGPT | Works: a typed request was answered from the notes | Not tested by attaching | Not tested by picking |
+| ChatGPT | Works: a typed request was answered from the notes | Not shown in the **+** menu, or after typing `/` or `@` | Not shown in the **+** menu, or after typing `/` or `@` |
 
 - The connector's page in Claude lists only the four tools, grouped as read-only and write/delete, which matches their annotations.
+- ChatGPT's **+** menu lists the server itself (`codebudyy-mcp MCP3`), but not its notes or its prompt. The fallback is the tools, which work there.
 - A typed "Summarize this week's notes" uses the tools, not the prompt. ChatGPT summarized the calendar week (21 to 27 December), while the prompt asks for the last 7 days.
 - This is why the tools stay beside the resource and the prompt: the same notes are reachable in every client.
 
-Screenshots: `claude.png` and `chatgpt.png` (typed requests), `claude-connector.png` (what Claude lists), `inspector-resource.png` and `inspector-prompt.png` (the note opened as a resource and the prompt run).
+Screenshots: `claude.png` and `chatgpt.png` (typed requests), `claude-connector.png` (what Claude lists), `chatgpt-menu.png` (what ChatGPT's **+** menu lists), `inspector-resource.png` and `inspector-prompt.png` (the note opened as a resource and the prompt run).
 
 ## Quiz (3/3)
 
