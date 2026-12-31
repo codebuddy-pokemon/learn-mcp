@@ -1,0 +1,9 @@
+# Copy this file twice. Both copies are git-ignored, so they never leave your computer.
+#   .dev.vars      local work: Neon's dev branch
+#   .env.step-05   the live server: Neon's step-05 branch
+
+# Make your own value for each copy with:  openssl rand -base64 32
+BETTER_AUTH_SECRET=replace-with-a-long-random-value
+
+# Neon Console > Connect > choose the branch > copy the connection string
+DATABASE_URL=postgresql://user:password@your-branch.neon.tech/neondb?sslmode=require
