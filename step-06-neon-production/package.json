@@ -1,0 +1,46 @@
+{
+  "name": "learn-mcp-step-06",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env.step-06-dev node_modules/cf/bin/cf dev",
+    "build": "cf build",
+    "test": "vitest run",
+    "deploy": "cf deploy",
+    "typecheck": "cf workers types && tsc",
+    "auth:generate": "auth generate --config src/auth.cli.ts --output .cloudflare/auth-schema.sql",
+    "migrate:local": "cf d1 migrations apply f1b08bb5-a999-4ea3-9373-e2d8e8ff9bc8 --local --dir migrations",
+    "migrate:remote": "cf d1 migrations apply f1b08bb5-a999-4ea3-9373-e2d8e8ff9bc8 --dir migrations",
+    "db:migrate:dev": "node --env-file=.env.step-06-dev scripts/migrate.ts step-06-dev",
+    "db:role:dev": "node --env-file=.env.step-06-dev scripts/connector-role.ts dev",
+    "db:migrate": "node --env-file=.env.step-06 scripts/migrate.ts step-06",
+    "db:role": "node --env-file=.env.step-06 scripts/connector-role.ts live",
+    "db:explore": "node --env-file=.env.step-06-dev scripts/explore.ts",
+    "db:seed": "node --env-file=.env.step-06 scripts/seed-company.ts"
+  },
+  "dependencies": {
+    "@better-auth/cimd": "1.7.32",
+    "@better-auth/mcp": "1.7.32",
+    "@better-auth/oauth-provider": "1.7.32",
+    "@better-auth/sso": "1.7.32",
+    "@modelcontextprotocol/server": "2.4.0",
+    "agents": "0.35.0",
+    "better-auth": "1.7.32",
+    "pg": "8.23.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "2.2.3",
+    "@cloudflare/vitest-plugin": "1.13.2",
+    "@electric-sql/pglite": "0.6.4",
+    "@electric-sql/pglite-socket": "0.3.5",
+    "@types/node": "26.6.11",
+    "@types/pg": "8.23.1",
+    "auth": "1.7.32",
+    "cf": "1.4.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.5",
+    "vitest": "5.1.2"
+  }
+}

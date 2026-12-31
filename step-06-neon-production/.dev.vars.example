@@ -1,0 +1,16 @@
+# Copy this file into the four git-ignored files below. None of them ever
+# leaves your computer, and none is ever pasted into a chat.
+#
+#   .dev.vars          the Worker on your computer (npm run dev): BETTER_AUTH_SECRET only
+#   .dev.vars.live     the first deploy (--secrets-file): BETTER_AUTH_SECRET only
+#   .env.step-06-dev   the scripts, on Neon's step-06-dev branch: DATABASE_URL, and
+#                      LOCAL_DATABASE_URL, which npm run db:role:dev adds
+#   .env.step-06       the scripts, on Neon's step-06 branch: DATABASE_URL
+#
+# The Worker itself holds no database string: it reaches Neon through Hyperdrive.
+
+# For .dev.vars and .dev.vars.live. Make a new value for each with:  openssl rand -base64 32
+BETTER_AUTH_SECRET=replace-with-a-long-random-value
+
+# For the two .env files. Neon Console > Connect > choose the branch, role neondb_owner > copy
+DATABASE_URL=postgresql://neondb_owner:password@your-branch.neon.tech/neondb?sslmode=require
